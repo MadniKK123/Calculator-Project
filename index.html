@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+  
+    <title>Document</title>
+</head>
+<body>
+    <h1>Made By Muhammad Madni</h1>
+    <div class="calculator">
+        <input id="display" type="text" readonly>
+        <div class="buttons">
+            <button onclick="cleardisplay()">C</button>
+            <button onclick="appendvalue('/')">/</button>
+            <button onclick="appendvalue('*')">*</button>
+            <button onclick="appendvalue('-')">-</button>
+
+            <button onclick="appendvalue('7')">7</button>
+            <button onclick="appendvalue('8')">8</button>
+            <button onclick="appendvalue('9')">9</button>
+            <button onclick="appendvalue('+')">+</button>
+
+            <button onclick="appendvalue('4')">4</button>
+            <button onclick="appendvalue('5')">5</button>
+            <button onclick="appendvalue('6')">6</button>
+            <button onclick="calculateResult()">=</button>
+
+            <button onclick="appendvalue('1')">1</button>
+            <button onclick="appendvalue('2')">2</button>
+            <button onclick="appendvalue('3')">3</button>
+            <button onclick="appendvalue('0')">0</button>
+        </div>
+    </div>
+</body>
+</html>
